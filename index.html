@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In & Sign Up</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="sign.css" />
+  </head>
+  <body>
+    <div class="formContainer">
+      <div class="col col1">
+        <div class="imageLayer">
+          <img
+            class="mainImage"
+            src="https://media.istockphoto.com/id/1135341047/vector/login-page-on-laptop-screen-notebook-and-online-login-form-sign-in-page-user-profile-access.jpg?s=612x612&w=0&k=20&c=EsJEsevxVZujj_IU_nLz4tZcvmcXTy7sQt03bpfz3ZQ="
+            alt="image"
+          />
+        </div>
+        <p class="tagline">
+          We build Emotion not only Websites, Make it now by @Farooq Rahi
+        </p>
+      </div>
+      <div class="col col2">
+        <div class="btnBox">
+          <button class="btn btn1" id="login">Sign in</button>
+          <button class="btn btn2" id="register">Sign up</button>
+        </div>
+        <!-- <h3>Sign in</h3> -->
+
+        <div class="loginForm">
+          <div class="formTittle">
+            <span>Sign in</span>
+          </div>
+          <div class="formInput">
+            <input
+              type="text"
+              class="inputField"
+              placeholder="Username"
+              required
+            />
+            <div class="formInput password-box">
+              <input
+                type="password"
+                class="password"
+                id="loginPass"
+                placeholder="Password"
+                required
+              />
+              <i
+                class="fa-regular fa-eye-slash toggle-icon"
+                onclick="togglePassword('loginPass', this)"
+              ></i>
+            </div>
+            <div class="forgetpassword">
+              <a href="">Forget Password?</a>
+            </div>
+            <button class="submitBtn">
+              <span>Sign in</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="registerForm">
+          <div class="formTittle">
+            <span>Create Account</span>
+          </div>
+          <div class="formInput">
+            <input
+              type="text"
+              class="inputField email"
+              placeholder="Email"
+              required
+            />
+            <input
+              type="text"
+              class="inputField username"
+              placeholder="Username"
+              required
+            />
+            <input
+              type="password"
+              class="inputField password"
+              placeholder="Password"
+              required
+            />
+            <!-- <div class="forgetpassword">
+              <a href="">Forget Password?</a>
+            </div> -->
+            <button class="submitBtn">
+              <span>Sign Up</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="socialLogin">
+          <i class="bx bxl-google"></i>
+          <i class="bx bxl-facebook"></i>
+          <i class="bx bxl-github"></i>
+        </div>
+      </div>
+    </div>
+
+    <script src="sign.js"></script>
+  </body>
+</html>
